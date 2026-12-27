@@ -21,6 +21,8 @@ This repo contains the full sourcecode for CortexIDE. If you're new, welcome!
 
 - ⬇️ [Download](https://github.com/OpenCortexIDE/cortexide-binaries/releases/latest)
 
+- 🔌 [Remote SSH](./REMOTE_SSH.md)
+
 - 👋 [Discord](https://discord.gg/NFc3EKPany)
 
 - 🚙 [Project Board](https://github.com/orgs/OpenCortexIDE/projects/1)
