@@ -15,6 +15,7 @@
 	"serverLicensePrompt": "",
 	"serverApplicationName": "code-server-oss",
 	"serverDataFolderName": ".vscode-server-oss",
+	"serverDownloadUrlTemplate": "https://github.com/OpenCortexIDE/cortexide-binaries/releases/download/${version}/cortexide-reh-${os}-${arch}-${version}.tar.gz",
 	"tunnelApplicationName": "code-tunnel-oss",
 	"win32DirName": "CortexIDE",
 	"win32NameVersion": "Microsoft Code OSS",
@@ -235,5 +236,11 @@
 	],
 	"builtInExtensionsEnabledWithAutoUpdates": [
 		"GitHub.copilot-chat"
-	]
+	],
+	"extensionEnabledApiProposals": {
+		"cortexide.open-remote-ssh": [
+			"resolvers",
+			"contribViewsRemote"
+		]
+	}
 }
